@@ -52,8 +52,7 @@ Multiple banks contribute encrypted information batches to a virtual server, whe
 
 Decentralized technologies are employed to ensure tamper-proof evidence and auditable accountability for all encrypted data exchanges between institutions and the server. The framework is tested on agricultural lending decisions for rural borrowers in Virginia.
 
-<img width="1232" height="749" alt="Screenshot 2026-11-27 at 16 55 56" src="https://github.com/user-attachments/assets/8eb9f988-f8f6-4d35-9101-93aa8b9688cd" />
-
+<img width="1132" height="743" alt="Screenshot 2026-11-27 at 16 59 25" src="https://github.com/user-attachments/assets/d19480e6-6a7d-437a-ac88-1fd5ca9b5058" />
 
 ### 2. Responsible LLM Deployment for High-Stake Decisions by Decentralized Technologies and Human-AI Interactions
 Link to [PAPER:](https://ieeexplore.ieee.org/document/11154208) 
